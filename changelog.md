@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.13.2](https://github.com/Gamefoss/gamefoss/compare/v1.13.1...v1.13.2) (2026-12-02)
+
+### Bug Fixes
+
+* **authors:** removing unused import ([3b4020a](https://github.com/Gamefoss/gamefoss/commit/3b4020a84a3dc32a0be6589439ac00dbe8883a4a))
+* **pages:** fixing article ordering (newest first) ([2628821](https://github.com/Gamefoss/gamefoss/commit/2628821501270bdf44a199c2444a2143810afe57))
+
 ## [1.13.1](https://github.com/Gamefoss/gamefoss/compare/v1.13.0...v1.13.1) (2026-11-23)
 
 ## [1.13.0](https://github.com/Gamefoss/gamefoss/compare/v1.12.0...v1.13.0) (2026-11-18)
