@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.14.0](https://github.com/Gamefoss/gamefoss/compare/v1.13.2...v1.14.0) (2026-12-08)
+
+### Features
+
+* **agents:** adding article agent skill ([96a2579](https://github.com/Gamefoss/gamefoss/commit/96a25794ddb1c304ce3016e7e123c4d9631945c5))
+
 ## [1.13.2](https://github.com/Gamefoss/gamefoss/compare/v1.13.1...v1.13.2) (2026-12-02)
 
 ### Bug Fixes
